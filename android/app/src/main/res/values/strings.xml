@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Auto Buy Cola</string>
+    <string name="accessibility_service_label">Auto Buy Cola (Evade)</string>
+    <string name="accessibility_service_description">Tự động nhấn giữ hoặc chạm nhanh tại vị trí tâm ngắm để mua Cola trong Roblox Evade.</string>
+</resources>
+

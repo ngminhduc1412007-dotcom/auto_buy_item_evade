@@ -1,0 +1,15 @@
+AUTO BUY COLA - ROBLOX EVADE (PHIEN BAN WINDOWS)
+=================================================
+
+Cach su dung nhanh (khong can cai Python):
+1. Giai nen file ZIP nay (hoac chay truc tiep AutoBuyCola.exe).
+2. Mo Roblox va vao game Evade.
+3. Chay file AutoBuyCola.exe.
+   - Neu Roblox bo qua thao tac chuot, hay chuot phai vao AutoBuyCola.exe -> "Run as administrator".
+4. Dua con tro chuot dat len nut mua Cola trong game.
+5. Nhan to hop phim Alt + 1 de Bat dau / Tam dung (hoac bam nut "Bat dau" tren cua so de dem nguoc 2 giay).
+6. Nhan phim F12 de thoat han chuong trinh.
+
+Du phong neu Windows/Roblox chan .exe:
+- Cai AutoHotkey v2 va chay file auto_buy_cola.ahk kem theo trong goi nay.
+
